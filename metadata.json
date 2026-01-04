@@ -1,0 +1,7 @@
+{
+  "name": "M-Tech Solution Service & Repair",
+  "description": "Premium IT and Electronics repair service website for M-Tech Solution Malaysia, featuring an AI-powered diagnostic assistant.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
